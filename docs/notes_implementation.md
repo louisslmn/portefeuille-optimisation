@@ -1,4 +1,4 @@
-# Notes d’implémentation
+# Notes 
 
 ## Pourquoi une structure `src/` ?
 On sépare :
